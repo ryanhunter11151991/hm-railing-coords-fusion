@@ -1,0 +1,11 @@
+{
+	"autodeskProduct": "Fusion",
+	"type": "addin",
+	"author": "Huginn and Muninn Metalworks",
+	"description": {
+		"": "Export railing post and grade-break circle coordinates to a CSV (x,y,z,p in inches) for Huginn and Muninn Metalworks orders."
+	},
+	"version": "1.0.0",
+	"supportedOS": "windows|mac",
+	"editEnabled": true
+}
