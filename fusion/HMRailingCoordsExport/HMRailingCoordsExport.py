@@ -267,11 +267,11 @@ class _CommandCreatedHandler(adsk.core.CommandCreatedEventHandler):
             browse = inputs.addBoolValueInput(IN_BROWSE, "Browse...", False, "", False)
             browse.tooltip = "Choose where to save the CSV file."
 
-            gen = inputs.addBoolValueInput(IN_GENERATE, "Generate CSV (Step 1)", False, "", True)
+            gen = inputs.addBoolValueInput(IN_GENERATE, "Generate CSV (Step 1)", False, "", False)
             gen.tooltip = "Write x,y,z,1 for each selected circle, in selection order."
 
             mark = inputs.addBoolValueInput(
-                IN_MARK, "Mark selected as no-post grade breaks (1 -> 0)", False, "", True)
+                IN_MARK, "Mark selected as no-post grade breaks (1 -> 0)", False, "", False)
             mark.tooltip = "Change matching rows in the CSV from 1 to 0."
 
             status = inputs.addTextBoxCommandInput(IN_STATUS, "Status", "", 4, True)
